@@ -24,7 +24,7 @@ export default function RegisterPage() {
 
   return (
     <div className="auth-center">
-      <div className="neo-card auth-card">
+      <div className="card auth-card ard debt neo">
         <h1 className="auth-title">{t('register')}</h1>
 
         {error && <div className="alert-error" role="alert">{error}</div>}
@@ -59,7 +59,7 @@ export default function RegisterPage() {
             />
           </FormField>
 
-          <button className="neo-btn neo-primary" disabled={loading} type="submit" aria-busy={loading}>
+          <button className="btn neo-primary" disabled={loading} type="submit" aria-busy={loading}>
             {loading ? (t('loading') ?? '...') : t('register')}
           </button>
         </form>
